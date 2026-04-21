@@ -1,0 +1,32 @@
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.csproj.AssemblyReference.cache
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.Example2.resources
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.MainFrm.resources
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.Properties.Resources.resources
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.csproj.GenerateResource.cache
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.csproj.CoreCompileInputs.cache
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\bin\Debug\MainForm.cs.exe.config
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\bin\Debug\MainForm.cs.exe
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\bin\Debug\MainForm.cs.pdb
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.exe
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.pdb
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.Example4.resources
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.Example1.resources
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.POS_Admin.resources
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.User_AccountFrm.resources
+C:\Users\Eyanne Adoremos\source\repos\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.OrderingPOs_Admin.resources
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\bin\Debug\MainForm.cs.exe.config
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\bin\Debug\MainForm.cs.exe
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\bin\Debug\MainForm.cs.pdb
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.csproj.AssemblyReference.cache
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.Example1.resources
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.Example2.resources
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.Example4.resources
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.MainFrm.resources
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.OrderingPOs_Admin.resources
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.POS_Admin.resources
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.Properties.Resources.resources
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.User_AccountFrm.resources
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.csproj.GenerateResource.cache
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.csproj.CoreCompileInputs.cache
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.exe
+C:\Users\Eyanne Adoremos\OneDrive\Desktop\2nd yr\MainForm.cs\MainForm.cs\obj\Debug\MainForm.cs.pdb
